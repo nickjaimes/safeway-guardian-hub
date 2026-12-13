@@ -71,3 +71,40 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `package-lock.json`
+2. `package.json`
+3. `.env`
+4. `.gitignore`
+5. `bun.lockb`
+6. `components.json`
+7. `eslint.config.js`
+8. `index.html`
+9. `postcss.config.js`
+10. `public/`
+   - `favicon.ico`
+   - `placeholder.svg`
+   - `robots.txt`
+11. `src/`
+   - `App.css`
+   - `App.tsx`
+   - `components/`
+   - `hooks/`
+   - `index.css`
+   - `integrations/`
+   - `lib/`
+   - `main.tsx`
+   - `pages/`
+   - `vite-env.d.ts`
+12. `supabase/`
+   - `config.toml`
+   - `migrations/`
+13. `tailwind.config.ts`
+14. `tsconfig.app.json`
+15. `tsconfig.json`
+16. `tsconfig.node.json`
+17. `vite.config.ts`
